@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft drop shadow under card -->
+    <path
+        android:fillColor="#0B3B38"
+        android:fillAlpha="0.32"
+        android:pathData="M37,34L71,34Q79,34 79,42L79,72Q79,80 71,80L37,80Q29,80 29,72L29,42Q29,34 37,34Z" />
+    <!-- Main rounded schedule card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,32L71,32Q79,32 79,40L79,70Q79,78 71,78L37,78Q29,78 29,70L29,40Q29,32 37,32Z" />
+    <!-- Card header bar -->
+    <path
+        android:fillColor="#CCFBF1"
+        android:pathData="M37,32L71,32Q79,32 79,40L79,44L29,44L29,40Q29,32 37,32Z" />
+    <!-- Top binding clips -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M42,27L46,27Q48,27 48,29L48,36Q48,38 46,38L42,38Q40,38 40,36L40,29Q40,27 42,27Z" />
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M62,27L66,27Q68,27 68,29L68,36Q68,38 66,38L62,38Q60,38 60,36L60,29Q60,27 62,27Z" />
+    <!-- 2x2 schedule grid tiles -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M38,49L49,49Q52,49 52,52L52,58Q52,61 49,61L38,61Q35,61 35,58L35,52Q35,49 38,49Z" />
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M59,49L70,49Q73,49 73,52L73,58Q73,61 70,61L59,61Q56,61 56,58L56,52Q56,49 59,49Z" />
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M38,64L49,64Q52,64 52,67L52,70Q52,73 49,73L38,73Q35,73 35,70L35,67Q35,64 38,64Z" />
+    <path
+        android:fillColor="#99F6E4"
+        android:pathData="M59,64L66,64Q68,64 68,66L68,70Q68,72 66,72L59,72Q56,72 56,70L56,66Q56,64 59,64Z" />
+    <!-- Amber gold accent badge dot (bottom-right) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,65m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M73,65m-6.5,0a6.5,6.5 0,1 1,13 0a6.5,6.5 0,1 1,-13 0" />
+</vector>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Binding rings -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,27L46,27Q48,27 48,29L48,37L40,37L40,29Q40,27 42,27Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,27L66,27Q68,27 68,29L68,37L60,37L60,29Q60,27 62,27Z" />
+    <!-- Outer card frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M37,33L71,33Q79,33 79,41L79,70Q79,78 71,78L37,78Q29,78 29,70L29,41Q29,33 37,33ZM35,44L35,70Q35,72 37,72L71,72Q73,72 73,70L73,44Z" />
+    <!-- 2x2 grid squares -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,49L51,49L51,58L40,58Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,49L68,49L68,58L57,58Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,62L51,62L51,69L40,69Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,62L68,62L68,69L57,69Z" />
+</vector>

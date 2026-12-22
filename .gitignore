@@ -1,0 +1,31 @@
+# Gradle / Build
+.gradle/
+.kotlin/
+.cxx/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local configuration (never commit local paths)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+
+# Signing keys
+*.jks
+*.keystore
+signing.properties
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.log
